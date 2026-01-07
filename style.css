@@ -1,0 +1,261 @@
+/* ===============================
+   Global Reset & Base Styles
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ===============================
+   Navbar
+================================ */
+.navbar {
+    background-color: #1f3c88; /* corporate blue */
+    color: #ffffff;
+    padding: 18px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h1 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #f4a261;
+}
+
+/* Ensure navbar is reference */
+.navbar {
+    position: relative;
+    overflow: visible;
+}
+/* More menu wrapper */
+.more-menu {
+    position: relative;
+    display: inline-block;
+}
+
+/* More button */
+.more-btn {
+    color: #ffffff;
+    cursor: pointer;
+    padding: 8px 12px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+/* Show color on hover */
+.more-menu:hover .more-btn {
+    color: #f4a261; /* same accent color as link hover */
+}
+
+/* Dropdown box */
+.more-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 4px); /* small gap below More button */
+    right: 0;
+    background-color: #1f3c88; /* match navbar */
+    min-width: 170px;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    z-index: 10000;
+}
+
+/* Dropdown links */
+.more-dropdown a {
+    display: block;
+    padding: 12px 16px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s ease, padding-left 0.3s ease;
+}
+
+/* Dropdown link hover effect */
+.more-dropdown a:hover {
+    background-color: #f4a261; /* accent color */
+    color: #1f3c88; /* text contrast on hover */
+    padding-left: 20px;
+}
+
+/* Show dropdown on hover */
+.more-menu:hover .more-dropdown {
+    display: block;
+}
+
+/* ===============================
+   Main Content / Hero Section
+================================ */
+.main-content {
+    background: linear-gradient(
+        rgba(31, 60, 136, 0.85),
+        rgba(31, 60, 136, 0.85)
+    ),
+    url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d") center/cover no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.main-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.main-content h1 span {
+    color: #f4a261;
+}
+
+.main-content p {
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+/* ===============================
+   Sections (Common Styling)
+================================ */
+.services,
+.about,
+.contact {
+    background-color: #ffffff;
+    margin: 40px auto;
+    padding: 60px 40px;
+    max-width: 1100px;
+    border-radius: 6px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    font-size: 30px;
+    color: #1f3c88;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.services p,
+.about p,
+.contact p {
+    font-size: 16px;
+    color: #555555;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 10px auto;
+}
+
+/* ===============================
+   Footer
+================================ */
+.footer {
+    background-color: #1f3c88;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+/* ===============================
+   Responsive Design
+================================ */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar a {
+        margin: 10px 10px 0 10px;
+    }
+
+    .main-content h1 {
+        font-size: 32px;
+    }
+
+    .services,
+    .about,
+    .contact {
+        padding: 40px 20px;
+    }
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #1f3c88;
+}
+
+.contact-form button {
+    background-color: #1f3c88;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #16306d;
+}
+
+.contact-info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.contact-info strong {
+    color: #1f3c88;
+}
+
+.map-container {
+    margin: 25px auto 35px auto;
+    max-width: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
